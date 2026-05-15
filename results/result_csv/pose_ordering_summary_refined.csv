@@ -1,0 +1,11 @@
+example_name,first_pose1,first_pose2,first_pose3,ordering_ok
+example1,3,0,3,FALSE
+example2,0,0,11,FALSE
+example3,0,36,,FALSE
+example4,0,7,0,FALSE
+example5,0,12,10,FALSE
+example6,1,0,0,FALSE
+example7,15,0,13,FALSE
+example8,0,3,13,TRUE
+example9,5,0,34,FALSE
+example10,3,0,0,FALSE

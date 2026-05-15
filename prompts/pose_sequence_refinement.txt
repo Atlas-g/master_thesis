@@ -1,0 +1,11 @@
+I want to you to do the following task: Given 3 paragraph of texts describing 3 poses of the same person in a sequence, we want to use them to generate a video(text2video).Modify the text description of the poses to make sure that the video generated is good enough in these aspects:
+1.The video should contain all 3 poses of the same person in sequence and each frame there should be exactly ONE person. 
+2.The movement of this person should be swift, continuous and natural.
+3.Keep the description of the pose as unchanged.
+4.Give a version without all icons/labels/emojis/splitting lines, just complete and pure text description.
+5.Make sure there are no extra limbs, duplicated arms, fused bodies, stretched limbs, or artifacts during transitions between the poses.
+6.Make sure all three poses are covered in the video and all of the pose appear clearly and naturally.
+7.Make sure that the transition between poses are natural and slow, not in a sudden and can be done by a normal human.
+8.In the description you must always use "the person" instead of he/she/they and use "the person's" instead of his/her/their, which should be strictly followed.
+9.Your feedback is just a paragraph of natural language words that can be used as prompt to generate video.
+The following are the descriptions of the poses:

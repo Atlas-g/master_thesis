@@ -1,0 +1,10 @@
+imageio
+imageio-ffmpeg
+mediapipe
+numpy
+opencv-python
+pandas
+pillow
+requests
+torch
+transformers

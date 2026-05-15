@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "text2video-pose-eval"
+version = "0.1.0"
+description = "Prompt refinement and evaluation utilities for pose-sequence text-to-video generation."
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+  "imageio",
+  "imageio-ffmpeg",
+  "mediapipe",
+  "numpy",
+  "opencv-python",
+  "pandas",
+  "pillow",
+  "requests",
+  "torch",
+  "transformers",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

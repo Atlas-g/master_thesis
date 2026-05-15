@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Local configuration and secrets
+.env
+*.local
+
+# Caches
+.cache/
+.hf_cache/
+.mypy_cache/
+.pytest_cache/
+
+# Large generated assets
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.npy
+*.npz
+*.bin
+*.pt
+*.pth
+*.safetensors
+
+# Experiment outputs
+data/examples/
+data/poses/
+models/
+results/**
+!results/
+!results/result_csv/
+!results/result_csv/*.csv
+!results/result_csv/README.md
+
+# Office exports kept outside the code repository
+*.pptx
+*.docx
